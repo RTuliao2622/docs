@@ -1,0 +1,15 @@
+# BOOSEapp
+
+## Overview
+
+This is the main BOOSEapp application project.
+
+## Features
+
+- Drawing shapes
+- Canvas manipulation
+- Command pattern implementation
+
+## Project Structure
+
+Details about the classes and architecture.

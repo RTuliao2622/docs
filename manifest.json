@@ -1,0 +1,616 @@
+{
+  "source_base_path": "C:/Users/asus/source/repos/ase-boose-assignment-RTuliao2622",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "README.md",
+      "output": {
+        ".html": {
+          "relative_path": "README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEApp.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEApp.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApp.AppCanvas",
+      "Summary": "<p sourcefile=\"boose/BOOSEApp.AppCanvas.yml\" sourcestartlinenumber=\"1\">Canvas implementation for BOOSE drawing commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEApp_1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEApp_1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEApp",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppArray.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppArray.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppArray",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppArray.yml\" sourcestartlinenumber=\"1\">The AppArray class implements array variable support for BOOSE programs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppBoolean.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppBoolean.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppBoolean",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppBoolean.yml\" sourcestartlinenumber=\"1\">AppBoolean extends the BOOSE Boolean class without instance restrictions.\nAllows unlimited boolean variable declarations and supports boolean operators (and and, ||, !).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppCommandFactory",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Factory class for creating BOOSE drawing commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppDrawTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppDrawTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppDrawTo",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppDrawTo.yml\" sourcestartlinenumber=\"1\">Custom implementation of the BOOSE 'drawto' command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppElse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppElse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppElse",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppElse.yml\" sourcestartlinenumber=\"1\">The AppElse class implements the 'else' command for BOOSE conditional statements.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppIf.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppIf.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppIf",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppIf.yml\" sourcestartlinenumber=\"1\">The AppIf class represents a conditional IF command in the BOOSE application.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppMoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppMoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppMoveTo",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppMoveTo.yml\" sourcestartlinenumber=\"1\">Custom implementation of the BOOSE 'moveto' command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppParser",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppParser.yml\" sourcestartlinenumber=\"1\">The AppParser extends the BOOSE Parser to handle custom variable types and commands.\nCreated because the base Parser does not support variable assignments for custom types like AppInt.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppRect",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppRect.yml\" sourcestartlinenumber=\"1\">Custom implementation of the BOOSE 'rect' command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppSetColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppSetColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppSetColour",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppSetColour.yml\" sourcestartlinenumber=\"1\">Custom implementation of the BOOSE 'setcolour' command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppTri.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppTri.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppTri",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppTri.yml\" sourcestartlinenumber=\"1\">Custom implementation of the BOOSE 'tri' command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.AppWrite.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.AppWrite.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppWrite",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.AppWrite.yml\" sourcestartlinenumber=\"1\">The AppWrite command, which outputs text to the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.CommandFactorySingleton.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.CommandFactorySingleton.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.CommandFactorySingleton",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.CommandFactorySingleton.yml\" sourcestartlinenumber=\"1\">Singleton wrapper for the <xref href=\"BOOSEapp.AppCommandFactory\" data-throw-if-not-resolved=\"false\"></xref>.\nEnsures that the application uses a single shared instance of the command factory.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main Windows Form for the BOOSE drawing application.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.LoggingCanvasDecorator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.LoggingCanvasDecorator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.LoggingCanvasDecorator",
+      "Summary": "<p sourcefile=\"boose/BOOSEapp.LoggingCanvasDecorator.yml\" sourcestartlinenumber=\"1\">A decorator class that adds simple logging behaviour to any ICanvas object.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppBooleanTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppBooleanTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppBooleanTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppBooleanTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppBoolean\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies boolean variable declarations, assignments, and logical operations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppCanvasTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppCanvasTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCanvasTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppCanvasTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEApp.AppCanvas\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerfies drawing behaviour, pen state, colour handling, and canvas management.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppCircleTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppCircleTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCircleTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppCircleTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"AppCircle\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies circle drawing functionality and parameter validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppCommandFactoryTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppCommandFactoryTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCommandFactoryTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppCommandFactoryTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppCommandFactory\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies that the factory correctly instantiates all command types.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppDrawToTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppDrawToTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppDrawToTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppDrawToTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppDrawTo\" data-throw-if-not-resolved=\"false\"></xref> class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppElseTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppElseTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppElseTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppEndTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppEndTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppEndTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppIfTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppIfTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppIfTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppIntTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppIntTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppIntTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppIntTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"AppInt\" data-throw-if-not-resolved=\"false\"></xref> command.\nEnsures correct behaviour for declaration, assignment, and error handling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppMoveToTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppMoveToTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppMoveToTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppMoveToTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppMoveTo\" data-throw-if-not-resolved=\"false\"></xref> class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppRealTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppRealTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppRealTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppRealTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"AppReal\" data-throw-if-not-resolved=\"false\"></xref> command.\nEnsures correct behaviour for declaration, assignment, and expression evaluation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppRectTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppRectTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppRectTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppRectTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppRect\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies rectangle drawing functionality and parameter validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppSetColourTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppSetColourTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppSetColourTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppSetColourTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppSetColour\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies pen color setting functionality and RGB validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppTriTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppTriTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppTriTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppTriTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppTri\" data-throw-if-not-resolved=\"false\"></xref> class.\nVerifies triangle drawing functionality and parameter validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.AppWriteTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.AppWriteTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppWriteTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.AppWriteTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.AppWrite\" data-throw-if-not-resolved=\"false\"></xref> command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.BOOSEtests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.BOOSEtests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.BOOSEtests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.BOOSEtests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for verifying BOOSE drawing commands.\nDISCLAIMER: Only 5 tests can be ran at the same time due to parser limitations/restrictions. (I think)</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.LoggingCanvasDecoratorTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.LoggingCanvasDecoratorTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.LoggingCanvasDecoratorTests",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.LoggingCanvasDecoratorTests.yml\" sourcestartlinenumber=\"1\">Tests for verifying that <xref href=\"BOOSEapp.LoggingCanvasDecorator\" data-throw-if-not-resolved=\"false\"></xref>\ncorrectly records canvas operations to a log file.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.TestBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.TestBase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.TestBase",
+      "Summary": "<p sourcefile=\"boose/BOOSEappTests.TestBase.yml\" sourcestartlinenumber=\"1\">Base class providing shared setup for all BOOSE test classes.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "boose/BOOSEappTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/BOOSEappTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "boose/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "boose/toc.html"
+        },
+        ".json": {
+          "relative_path": "boose/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

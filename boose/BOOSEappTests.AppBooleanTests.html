@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AppBooleanTests | Robert Tuliao BOOSEapp </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AppBooleanTests | Robert Tuliao BOOSEapp ">
+      
+      <meta name="description" content="Unit tests for the  class. Verifies boolean variable declarations, assignments, and logical operations.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/new/main/apiSpec/new?filename=BOOSEappTests_AppBooleanTests.md&amp;value=---%0Auid%3A%20BOOSEappTests.AppBooleanTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Robert Tuliao BOOSEapp">
+            Robert Tuliao BOOSEapp
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEappTests.AppBooleanTests">
+
+
+
+  <h1 id="BOOSEappTests_AppBooleanTests" data-uid="BOOSEappTests.AppBooleanTests" class="text-break">
+Class AppBooleanTests  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L10"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BOOSEappTests.html">BOOSEappTests</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BOOSEappTests.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Unit tests for the <a class="xref" href="BOOSEapp.AppBoolean.html">AppBoolean</a> class.
+Verifies boolean variable declarations, assignments, and logical operations.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public sealed class AppBooleanTests : TestBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="BOOSEappTests.TestBase.html">TestBase</a></div>
+      <div><span class="xref">AppBooleanTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="BOOSEappTests.TestBase.html#BOOSEappTests_TestBase_BaseSetup">TestBase.BaseSetup()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_AndOperator_EvaluatesCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_AndOperator_EvaluatesCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_AndOperator_EvaluatesCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_AndOperator_EvaluatesCorrectly">
+  Boolean_AndOperator_EvaluatesCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L64"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_AndOperator_EvaluatesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_CaseInsensitiveLiterals_WorkCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_CaseInsensitiveLiterals_WorkCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_CaseInsensitiveLiterals_WorkCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_CaseInsensitiveLiterals_WorkCorrectly">
+  Boolean_CaseInsensitiveLiterals_WorkCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that boolean literals are case-insensitive.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_CaseInsensitiveLiterals_WorkCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_ComplexExpression_EvaluatesCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_ComplexExpression_EvaluatesCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_ComplexExpression_EvaluatesCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_ComplexExpression_EvaluatesCorrectly">
+  Boolean_ComplexExpression_EvaluatesCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L99"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies complex boolean expressions with multiple operators.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_ComplexExpression_EvaluatesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_Declaration_BothKeywordsWork_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Declaration_BothKeywordsWork*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_Declaration_BothKeywordsWork" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Declaration_BothKeywordsWork">
+  Boolean_Declaration_BothKeywordsWork()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L16"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that boolean variables can be declared with both keywords.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_Declaration_BothKeywordsWork()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_InvalidSyntax_ThrowsCommandException_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_InvalidSyntax_ThrowsCommandException*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_InvalidSyntax_ThrowsCommandException" data-uid="BOOSEappTests.AppBooleanTests.Boolean_InvalidSyntax_ThrowsCommandException">
+  Boolean_InvalidSyntax_ThrowsCommandException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L128"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that invalid expression syntax throws CommandException.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_InvalidSyntax_ThrowsCommandException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_Literals_StoreCorrectValues_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Literals_StoreCorrectValues*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_Literals_StoreCorrectValues" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Literals_StoreCorrectValues">
+  Boolean_Literals_StoreCorrectValues()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that boolean literals are assigned correctly.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_Literals_StoreCorrectValues()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_NotOperator_EvaluatesCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_NotOperator_EvaluatesCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_NotOperator_EvaluatesCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_NotOperator_EvaluatesCorrectly">
+  Boolean_NotOperator_EvaluatesCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L88"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies NOT operator (!) works correctly.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_NotOperator_EvaluatesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_OrOperator_EvaluatesCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_OrOperator_EvaluatesCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_OrOperator_EvaluatesCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_OrOperator_EvaluatesCorrectly">
+  Boolean_OrOperator_EvaluatesCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies OR operator (||) works correctly.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_OrOperator_EvaluatesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_Reassignment_UpdatesValue_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Reassignment_UpdatesValue*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_Reassignment_UpdatesValue" data-uid="BOOSEappTests.AppBooleanTests.Boolean_Reassignment_UpdatesValue">
+  Boolean_Reassignment_UpdatesValue()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that boolean variables can be reassigned.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_Reassignment_UpdatesValue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_UnknownVariable_ThrowsCommandException_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_UnknownVariable_ThrowsCommandException*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_UnknownVariable_ThrowsCommandException" data-uid="BOOSEappTests.AppBooleanTests.Boolean_UnknownVariable_ThrowsCommandException">
+  Boolean_UnknownVariable_ThrowsCommandException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L119"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that referencing unknown variable throws CommandException.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_UnknownVariable_ThrowsCommandException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEappTests_AppBooleanTests_Boolean_WithVariableReferences_EvaluatesCorrectly_" data-uid="BOOSEappTests.AppBooleanTests.Boolean_WithVariableReferences_EvaluatesCorrectly*"></a>
+
+  <h3 id="BOOSEappTests_AppBooleanTests_Boolean_WithVariableReferences_EvaluatesCorrectly" data-uid="BOOSEappTests.AppBooleanTests.Boolean_WithVariableReferences_EvaluatesCorrectly">
+  Boolean_WithVariableReferences_EvaluatesCorrectly()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L109"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies boolean expressions with variable references.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Boolean_WithVariableReferences_EvaluatesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-RTuliao2622/blob/main/BOOSEapp/BOOSEappTests/AppBooleanTests.cs/#L10" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
